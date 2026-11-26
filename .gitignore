@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/app.db
+data/user_corrections.csv
+run_log.txt
+.env
+venv/
+.venv/
