@@ -22,3 +22,23 @@ python train_model.py
 Delete `data/app.db` to remove all accounts and start fresh.
 
 See **GUIDE.md** for a full explanation of every page and file, the results, and viva questions.
+
+## Screenshots
+
+Taken from the running app with the demo account.
+
+| Login | Dashboard |
+|---|---|
+| ![Login](screenshots/00_login.png) | ![Dashboard](screenshots/01_dashboard.png) |
+
+| Budgets | Forecast |
+|---|---|
+| ![Budgets](screenshots/04_budgets.png) | ![Forecast](screenshots/07_forecast.png) |
+
+| Subscriptions | Unusual spends |
+|---|---|
+| ![Subscriptions](screenshots/05_subscriptions.png) | ![Unusual spends](screenshots/06_unusual_spends.png) |
+
+| Add transactions | Transactions |
+|---|---|
+| ![Add transactions](screenshots/02_add_transactions.png) | ![Transactions](screenshots/03_transactions.png) |
