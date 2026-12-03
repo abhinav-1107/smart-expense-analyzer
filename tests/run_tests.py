@@ -1,5 +1,5 @@
 """
-Functional tests for Smart Expense Analyzer (26 checks).
+Functional tests for Smart Expense Analyzer (27 checks).
 
 Run from the project folder:   python tests/run_tests.py
 
@@ -83,6 +83,10 @@ check("Storage", "All parsed sample SMS saved", len(parsed), added)
 check("Storage", "Same SMS saved twice is skipped", (0, len(parsed)), (added2, dup2))
 uid2, _ = db.create_user("Second", "s@x.com", "abc123")
 check("Storage", "Second user sees none of first user's data", 0, len(db.load_transactions(uid2)))
+
+# 4b. Bank statement CSV (50 payments + 2 salary credits)
+st = sp.parse_statement_csv("data/sample_statement.csv")
+check("Storage", "Bank statement: 50 payments read", 50, int((st["type"] == "Debit").sum()))
 
 # 5. Analysis on the sample data
 df = db.load_transactions(uid)
